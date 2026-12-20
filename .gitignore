@@ -1,0 +1,12 @@
+/target/
+/dist/
+/benchmark/
+/profile/
+/tools/*
+!/tools/icon/
+node_modules/
+*.log
+*.zip
+*.exe
+*.dll
+.env*

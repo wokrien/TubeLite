@@ -1,0 +1,14 @@
+document.addEventListener("keydown", event => {
+  if (event.code !== "KeyL" || !event.altKey || event.repeat ||
+      event.ctrlKey || event.shiftKey || event.metaKey ||
+      event.target.closest("input,textarea,[contenteditable=true]")) return;
+  const video = document.querySelector("#movie_player video");
+  if (!video || document.querySelector("#movie_player.ad-showing")) return;
+  event.preventDefault();
+  video.loop = !video.loop;
+  const label = document.createElement("div");
+  label.textContent = video.loop ? "Повтор включён" : "Повтор выключен";
+  label.style.cssText = "position:fixed;top:80px;right:24px;padding:12px;background:#222;color:white;z-index:2147483647;font:16px sans-serif;border-radius:8px";
+  document.body.append(label);
+  setTimeout(() => label.remove(), 1500);
+});

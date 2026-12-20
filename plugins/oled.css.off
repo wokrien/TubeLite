@@ -1,0 +1,5 @@
+html[dark], html[dark] ytd-app, html[dark] #masthead-container {
+  --yt-spec-base-background: #000;
+  --yt-spec-raised-background: #101010;
+  background-color: #000 !important;
+}

@@ -1,0 +1,30 @@
+/* Leave the player controls and its Skip button available. */
+ytd-ad-slot-renderer,
+yt-ad-slot-view-model,
+ytd-display-ad-renderer,
+ytd-in-feed-ad-layout-renderer,
+ytd-promoted-sparkles-web-renderer,
+ytd-promoted-video-renderer,
+ytd-promoted-sparkles-text-search-renderer,
+ytd-banner-promo-renderer,
+ytd-player-legacy-desktop-watch-ads-renderer,
+ytd-action-companion-ad-renderer,
+ytd-companion-slot-renderer,
+ytd-video-masthead-ad-v3-renderer,
+ytd-statement-banner-renderer:has(ytd-ad-slot-renderer),
+#masthead-ad, #player-ads, #panels > ytd-ads-engagement-panel-content-renderer,
+#movie_player .ytp-ad-overlay-container,
+#movie_player .ytp-ad-image-overlay,
+#movie_player .ytp-ad-text-overlay,
+ytd-rich-item-renderer:has(ytd-ad-slot-renderer, yt-ad-slot-view-model, ytd-in-feed-ad-layout-renderer),
+ytd-rich-section-renderer:has(> #content > ytd-ad-slot-renderer) {
+  display: none !important;
+}
+
+/* Let the remaining videos share the first row when an ad preceded a shelf. */
+@media (min-width: 1000px) {
+  ytd-rich-grid-renderer > #contents:has(> ytd-rich-item-renderer:nth-child(-n+6) ytd-ad-slot-renderer):has(> ytd-rich-section-renderer:nth-child(-n+7)) > ytd-rich-item-renderer:nth-child(-n+6):not(ytd-rich-section-renderer ~ *) {
+    flex-grow: 1 !important;
+    max-width: calc(50% - 16px) !important;
+  }
+}

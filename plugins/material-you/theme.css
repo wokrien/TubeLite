@@ -1,0 +1,157 @@
+/* Material 3 tonal surfaces. Scope all changes so the original site can be restored. */
+html[data-tl-theme="material"] {
+  --tl-bg: oklch(98.4% .008 var(--tl-h));
+  --tl-surface: oklch(96% .015 var(--tl-h));
+  --tl-high: oklch(92.8% .022 var(--tl-h));
+  --tl-active: oklch(89% .055 var(--tl-h));
+  --tl-on: oklch(22% .018 var(--tl-h));
+  --tl-soft: oklch(42% .028 var(--tl-h));
+  --tl-line: oklch(83% .026 var(--tl-h));
+  --tl-primary: oklch(44% .145 var(--tl-h));
+  --tl-on-primary: #fff;
+  --tl-on-active: oklch(29% .086 var(--tl-h));
+  color-scheme: light;
+}
+html[data-tl-theme="material"][data-tl-dark] {
+  --tl-bg: oklch(16.5% .015 var(--tl-h));
+  --tl-surface: oklch(21% .018 var(--tl-h));
+  --tl-high: oklch(26.5% .024 var(--tl-h));
+  --tl-active: oklch(33% .068 var(--tl-h));
+  --tl-on: oklch(93% .012 var(--tl-h));
+  --tl-soft: oklch(80% .026 var(--tl-h));
+  --tl-line: oklch(37% .03 var(--tl-h));
+  --tl-primary: oklch(82% .106 var(--tl-h));
+  --tl-on-primary: oklch(22% .065 var(--tl-h));
+  --tl-on-active: oklch(92% .046 var(--tl-h));
+  color-scheme: dark;
+}
+html[data-tl-theme="material"][data-tl-oled] {
+  --tl-bg: #000;
+  --tl-surface: oklch(16.5% .014 var(--tl-h));
+  --tl-high: oklch(22% .02 var(--tl-h));
+}
+html[data-tl-theme="material"],
+html[data-tl-theme="material"] :is(ytd-app, ytd-masthead, ytd-watch-flexy, ytd-page-manager, ytd-popup-container, ytd-guide-renderer, ytd-mini-guide-renderer) {
+  --yt-spec-base-background: var(--tl-bg) !important;
+  --yt-spec-general-background-a: var(--tl-bg) !important;
+  --yt-spec-general-background-b: var(--tl-surface) !important;
+  --yt-spec-general-background-c: var(--tl-high) !important;
+  --yt-spec-raised-background: var(--tl-surface) !important;
+  --yt-spec-menu-background: var(--tl-surface) !important;
+  --yt-spec-brand-background-primary: var(--tl-bg) !important;
+  --yt-spec-brand-background-secondary: var(--tl-surface) !important;
+  --yt-spec-text-primary: var(--tl-on) !important;
+  --yt-spec-text-secondary: var(--tl-soft) !important;
+  --yt-spec-icon-active-other: var(--tl-on) !important;
+  --yt-spec-icon-inactive: var(--tl-soft) !important;
+  --yt-spec-10-percent-layer: var(--tl-high) !important;
+  --yt-spec-badge-chip-background: var(--tl-surface) !important;
+  --yt-spec-outline: var(--tl-line) !important;
+  --yt-spec-additive-background: var(--tl-high) !important;
+  --yt-spec-call-to-action: var(--tl-primary) !important;
+  --yt-spec-brand-button-background: var(--tl-primary) !important;
+  --yt-spec-brand-button-text: var(--tl-on-primary) !important;
+  --ytd-searchbox-background: var(--tl-surface) !important;
+  --ytd-searchbox-text-color: var(--tl-on) !important;
+  --ytd-searchbox-border-color: transparent !important;
+  --ytd-searchbox-legacy-button-color: var(--tl-surface) !important;
+  --ytd-searchbox-legacy-button-border-color: transparent !important;
+}
+html[data-tl-theme="material"] :is(body, ytd-app, ytd-masthead, #masthead-container, #guide-content, ytd-mini-guide-renderer, ytd-feed-filter-chip-bar-renderer #chips-wrapper) {
+  background: var(--tl-bg) !important;
+  color: var(--tl-on) !important;
+}
+html[data-tl-theme="material"] ytd-masthead :is(.ytSearchboxComponentInputBox, .ytSearchboxComponentSearchButton, .ytSearchboxComponentInputBoxDark, #container.ytd-searchbox, #search-icon-legacy) {
+  background: var(--tl-surface) !important;
+  color: var(--tl-on) !important;
+  box-shadow: none !important;
+  border-color: transparent !important;
+}
+html[data-tl-theme="material"] ytd-masthead :is(.ytSearchboxComponentInputBox, #container.ytd-searchbox):focus-within {
+  outline: 2px solid var(--tl-primary);
+  outline-offset: -2px;
+}
+html[data-tl-theme="material"] :is(ytd-guide-entry-renderer #endpoint, ytd-mini-guide-entry-renderer, yt-chip-cloud-chip-renderer, yt-chip-cloud-chip-renderer #chip-container) {
+  border-radius: 24px !important;
+}
+html[data-tl-theme="material"] :is(ytd-guide-entry-renderer[active] #endpoint, ytd-guide-entry-renderer a[aria-current="page"], ytd-mini-guide-entry-renderer[is-active], yt-chip-cloud-chip-renderer[selected] #chip-container) {
+  background-color: var(--tl-active) !important;
+  color: var(--tl-on-active) !important;
+}
+html[data-tl-theme="material"] :is(yt-chip-cloud-chip-renderer[selected], ytd-guide-entry-renderer[active]) :is(#text, yt-icon, yt-formatted-string) {
+  color: var(--tl-on-active) !important;
+}
+html[data-tl-theme="material"] :is(ytd-thumbnail #thumbnail, yt-thumbnail-view-model, .ytThumbnailViewModelImage, ytd-rich-grid-media #thumbnail, ytd-watch-metadata #description, ytd-playlist-panel-renderer #container, ytd-multi-page-menu-renderer, ytd-menu-popup-renderer, .ytSearchboxComponentSuggestionsContainer) {
+  border-radius: 20px !important;
+}
+html[data-tl-theme="material"] :is(ytd-watch-metadata #description, .ytSearchboxComponentSuggestionsContainer, ytd-multi-page-menu-renderer, ytd-menu-popup-renderer) {
+  background-color: var(--tl-surface) !important;
+}
+html[data-tl-theme="material"] :is(ytd-watch-metadata, ytd-video-owner-renderer, ytd-channel-header-renderer) :is(.yt-spec-button-shape-next--filled, .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--filled) {
+  background: var(--tl-primary) !important;
+  color: var(--tl-on-primary) !important;
+}
+html[data-tl-theme="material"] ytd-watch-flexy:not([theater]):not([fullscreen]) #player-container-inner {
+  border-radius: 22px;
+  overflow: clip;
+}
+html[data-tl-theme="material"] :is(ytd-watch-flexy, ytd-watch-grid) #cinematics {
+  display: none !important;
+}
+
+/* Current desktop components also set foreground colors directly. */
+html[data-tl-theme="material"] :is(ytd-masthead, ytd-guide-renderer, ytd-mini-guide-renderer) :is(
+  #logo-icon, #guide-icon, #endpoint, yt-icon, yt-formatted-string, button, .ytSpecIconShapeHost, #country-code, .ytSearchboxComponentInput
+),
+html[data-tl-theme="material"] :is(
+  ytd-feed-nudge-renderer #title, ytd-feed-nudge-renderer #title-container,
+  ytd-watch-metadata h1, ytd-watch-metadata h1 yt-formatted-string, ytd-watch-metadata #info,
+  ytd-watch-metadata #description-inline-expander, ytd-watch-metadata #expand, ytd-watch-metadata #collapse,
+  ytd-channel-name #text a, #video-title, #video-title-link, .ytLockupMetadataViewModelTitle,
+  .ytLockupMetadataViewModelTitle .ytAttributedStringHost, .ytShortsLockupViewModelHostOutsideMetadataTitle,
+  ytd-comments-header-renderer #title, ytd-comments-header-renderer #count, ytd-comments-header-renderer #count *,
+  ytd-comment-view-model #author-text, ytd-comment-view-model #content-text,
+  ytd-comment-simplebox-renderer #placeholder-area, ytd-comment-simplebox-renderer #contenteditable-root,
+  ytd-video-renderer #video-title, ytd-video-renderer #description-text,
+  ytd-section-list-renderer #title, ytd-page-header-renderer h1, ytd-guide-section-renderer h3,
+  ytd-menu-service-item-renderer, ytd-menu-navigation-item-renderer, ytd-compact-link-renderer,
+  ytd-toggle-theme-compact-link-renderer, ytd-compact-link-renderer #label,
+  .ytSearchboxComponentSuggestion, .ytSuggestionComponentSuggestion,
+  .ytSpecButtonShapeNextMono:not(.ytSpecButtonShapeNextFilled), .ytChipShapeButtonReset
+) {
+  color: var(--tl-on) !important;
+}
+html[data-tl-theme="material"] :is(
+  ytd-feed-nudge-renderer #subtitle, ytd-feed-nudge-renderer #subtitle-container,
+  ytd-video-owner-renderer #owner-sub-count, ytd-video-renderer #metadata-line, ytd-video-meta-block #metadata-line,
+  ytd-video-meta-block #byline-container, .yt-content-metadata-view-model-wiz__metadata-text,
+  .ytContentMetadataViewModelMetadataText, .ytContentMetadataViewModelMetadataText a,
+  ytd-comment-view-model #published-time-text a, ytd-comment-view-model #vote-count-middle
+) { color:var(--tl-soft) !important }
+html[data-tl-theme="material"] :is(ytd-feed-nudge-renderer #content-wrapper, ytd-masthead #voice-search-button, .ytSpecButtonShapeNextTonal.ytSpecButtonShapeNextMono, .ytChipShapeInactive) {
+  background:var(--tl-surface) !important; border-color:var(--tl-line) !important;
+}
+html[data-tl-theme="material"] ytd-feed-nudge-renderer #content-wrapper {border-radius:24px !important}
+html[data-tl-theme="material"] :is(ytd-masthead .ytSpecButtonShapeNextCallToAction, ytd-watch-metadata a.yt-core-attributed-string__link, ytd-comment-view-model #more) {
+  color:var(--tl-primary) !important; border-color:var(--tl-line) !important;
+}
+html[data-tl-theme="material"] :is(ytd-watch-metadata, ytd-video-owner-renderer, ytd-channel-header-renderer, ytd-masthead, ytd-page-header-renderer) .ytSpecButtonShapeNextFilled.ytSpecButtonShapeNextMono {
+  background:var(--tl-primary) !important;
+  color:var(--tl-on-primary) !important;
+}
+html[data-tl-theme="material"] .ytChipShapeActive {
+  background:var(--tl-active) !important; color:var(--tl-on-active) !important;
+}
+
+html[data-tl-theme="material"] .ytChipShapeChip { border-radius: 20px !important }
+html[data-tl-theme="material"] :is(.ytChipShapeInactive,.ytChipShapeInactive .ytChipShapeText,
+  ytd-rich-shelf-renderer #title, ytd-rich-shelf-renderer #title-text,
+  ytd-reel-shelf-renderer #title, .ytShelfHeaderLayoutTitle, .ytShelfHeaderLayoutTitle .ytAttributedStringHost,
+  .ytSectionHeaderViewModelTitle, .ytSectionHeaderViewModelTitle .ytAttributedStringHost,
+  .ytShortsLockupViewModelHostOutsideMetadataTitle .ytAttributedStringHost) { color:var(--tl-on) !important }
+html[data-tl-theme="material"] ytd-feed-filter-chip-bar-renderer :is(#left-arrow-button,#right-arrow-button,#left-arrow,#right-arrow) {
+  background:var(--tl-bg) !important;
+}
+html[data-tl-theme="material"] ytd-feed-filter-chip-bar-renderer :is(#left-arrow-button,#right-arrow-button) button { background:var(--tl-surface) !important }
+html[data-tl-theme="material"] .ytSearchboxComponentInput::placeholder {color:var(--tl-soft) !important}
+
