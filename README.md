@@ -53,8 +53,4 @@ pwsh -File .\build.ps1
 
 Значок встроен в EXE из [assets/tubelite.ico](assets/tubelite.ico). Для обновления после изменения SVG выполните `npm ci --prefix tools/icon`, затем `node tools/icon/render.cjs` и повторите сборку. Для обычной сборки Node.js не нужен.
 
-## Участие в проекте
-
-Автор проекта — [wokrien](https://github.com/wokrien). В разработке, оформлении и тестировании участвовал ИИ-помощник OpenAI Codex.
-
 В [Issues](https://github.com/wokrien/TubeLite/issues) указывайте версию Windows, версию WebView2, включённые плагины и шаги для воспроизведения ошибки. Не прикладывайте cookies и файлы профиля.
